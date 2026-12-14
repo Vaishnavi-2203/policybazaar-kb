@@ -11,3 +11,5 @@ Reached by the Term Life Insurance tile on the home page. Opens as a full page, 
 | Mobile Number | tel, max 10 chars | `#mobileNo` |
 
 Buttons: "Talk to Expert", "View Plans" (`#submitButton`). Name mapping: the TC's "Number" is the Mobile Number field; "Name" is "Your Name"; "DOB" is Date of Birth. Locators for `#nameAdd`, `#dob`, `#mobileNo`, `#submitButton` verified unique 2026-12-14. Submit not exercised (mutation not permitted).
+
+Occupation, Income, Education, Smoker and City (TC data-set columns) have no field on this screen; only the four fields above are present (verified 2026-12-14, prod). Typing 15/05/1990 into #dob is accepted as typed. No required marker or inline error shows before View Plans is clicked.
